@@ -1,0 +1,28 @@
+; ModbusTcp.def : 声明 DLL 的模块参数。
+
+LIBRARY      "ModbusTcpAPI"
+
+EXPORTS
+    ; 此处可以是显式导出
+ mbtcpConnect
+ mbtcpConnectString
+ mbtcpClose
+ 
+ mbtcpSetTimeout
+ mbtcpSetDelay
+ mbtcpfcn01
+ mbtcpfcn02
+ mbtcpfcn03
+ mbtcpfcn04
+ mbtcpfcn05
+ mbtcpfcn06
+ mbtcpfcn15
+ mbtcpfcn16
+ GetPlcDataFromLocalBuf
+ GetPlcDataFromLocalBuf_Y
+ _SetAxisNum 
+ 
+ SetCoilState
+ SetWord  
+ SetDoubleWord
+ StartApiExProcess

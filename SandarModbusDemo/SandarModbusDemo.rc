@@ -1,0 +1,285 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#ifndef APSTUDIO_INVOKED
+#include "targetver.h"
+#endif
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 中文(简体，中国) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)
+LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_SIMPLIFIED
+#pragma code_page(936)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#ifndef APSTUDIO_INVOKED\r\n"
+    "#include ""targetver.h""\r\n"
+    "#endif\r\n"
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)\r\n"
+    "LANGUAGE 4, 2\r\n"
+    "#pragma code_page(936)\r\n"
+    "#include ""res\\SandarModbusDemo.rc2""  // 非 Microsoft Visual C++ 编辑的资源\r\n"
+    "#include ""l.CHS\\afxres.rc""      // 标准组件\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\SandarModbusDemo.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOGEX 0, 0, 170, 62
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "关于 SandarModbusDemo"
+FONT 9, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,14,14,21,20
+    LTEXT           "SandarModbusDemo，1.0 版",IDC_STATIC,42,14,114,8,SS_NOPREFIX
+    LTEXT           "Copyright (C) 2016",IDC_STATIC,42,26,114,8
+    DEFPUSHBUTTON   "确定",IDOK,113,41,50,14,WS_GROUP
+END
+
+IDD_SANDARMODBUSDEMO_DIALOG DIALOGEX 0, 0, 481, 373
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "SandarModbusDemo"
+FONT 9, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    PUSHBUTTON      "取消",IDCANCEL,424,352,50,14
+    COMBOBOX        IDC_COMBO_DEVICE_TYPE,37,7,48,30,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "设备类型",IDC_STATIC,7,7,28,8
+    LTEXT           "设备IP地址",IDC_STATIC,102,7,35,8
+    CONTROL         "",IDC_IPADDRESS,"SysIPAddress32",WS_TABSTOP,137,7,100,15
+    PUSHBUTTON      "连接",IDC_BUTTON_CONNETION,278,7,45,14
+    PUSHBUTTON      "读ALL",IDC_BUTTON_READ_DATA,429,225,45,14
+    PUSHBUTTON      "写ALL",IDC_BUTTON_WRITE,429,243,45,14
+    LTEXT           "未连接",IDC_STATIC_CONNET_STATE,238,8,22,8
+    GROUPBOX        "",IDC_STATIC,6,36,418,233
+    LTEXT           "寄存器",IDC_STATIC,9,45,22,8
+    COMBOBOX        IDC_COMBO_REGS_TYPE,9,55,32,30,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "地址",IDC_STATIC,41,45,15,8
+    LTEXT           "长度",IDC_STATIC,79,45,15,8
+    LTEXT           "数据",IDC_STATIC,103,45,15,8
+    LTEXT           "数据类型",IDC_STATIC,379,45,28,8
+    EDITTEXT        IDC_EDIT_ADDR,40,55,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_LEN,80,55,22,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_DATA,103,55,274,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO_DATA_TYPE,378,55,43,30,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_REGS_TYPE2,9,71,32,30,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_ADDR2,40,71,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_LEN2,80,71,22,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_DATA2,103,71,274,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO_DATA_TYPE2,378,71,43,30,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_REGS_TYPE3,9,86,32,30,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_ADDR3,40,86,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_LEN3,80,86,22,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_DATA3,103,86,274,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO_DATA_TYPE3,378,86,43,30,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_REGS_TYPE4,9,102,32,30,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_ADDR4,40,102,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_LEN4,80,102,22,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_DATA4,103,102,274,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO_DATA_TYPE4,378,102,43,30,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_REGS_TYPE5,9,118,32,30,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_ADDR5,40,118,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_LEN5,80,118,22,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_DATA5,103,118,274,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO_DATA_TYPE5,378,118,43,30,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_REGS_TYPE6,9,134,32,30,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_ADDR6,40,134,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_LEN6,80,134,22,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_DATA6,103,134,274,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO_DATA_TYPE6,378,134,43,30,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_REGS_TYPE7,9,151,32,30,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_ADDR7,40,151,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_LEN7,80,151,22,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_DATA7,103,151,274,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO_DATA_TYPE7,378,151,43,30,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_REGS_TYPE8,9,166,32,30,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_ADDR8,40,166,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_LEN8,80,166,22,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_DATA8,103,166,274,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO_DATA_TYPE8,378,166,43,30,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_REGS_TYPE9,9,182,32,30,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_ADDR9,40,182,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_LEN9,80,182,22,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_DATA9,103,182,274,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO_DATA_TYPE9,378,182,43,30,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_REGS_TYPE10,9,199,32,30,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_ADDR10,40,199,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_LEN10,80,199,22,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_DATA10,103,199,274,66,ES_MULTILINE | ES_AUTOVSCROLL | ES_AUTOHSCROLL | ES_WANTRETURN | WS_VSCROLL
+    COMBOBOX        IDC_COMBO_DATA_TYPE10,378,199,43,30,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_STATE,7,282,415,84,ES_MULTILINE | ES_AUTOVSCROLL | ES_AUTOHSCROLL | WS_VSCROLL | WS_HSCROLL
+    PUSHBUTTON      "读",IDC_BUTTON_READ_DATA2,427,55,23,14
+    PUSHBUTTON      "写",IDC_BUTTON_WRITE2,451,55,23,14
+    PUSHBUTTON      "读",IDC_BUTTON_READ_DATA3,427,71,23,14
+    PUSHBUTTON      "写",IDC_BUTTON_WRITE3,451,71,23,14
+    PUSHBUTTON      "读",IDC_BUTTON_READ_DATA4,427,87,23,14
+    PUSHBUTTON      "写",IDC_BUTTON_WRITE4,451,87,23,14
+    PUSHBUTTON      "读",IDC_BUTTON_READ_DATA5,427,102,23,14
+    PUSHBUTTON      "写",IDC_BUTTON_WRITE5,451,102,23,14
+    PUSHBUTTON      "读",IDC_BUTTON_READ_DATA6,427,118,23,14
+    PUSHBUTTON      "写",IDC_BUTTON_WRITE6,451,118,23,14
+    PUSHBUTTON      "读",IDC_BUTTON_READ_DATA7,427,135,23,14
+    PUSHBUTTON      "写",IDC_BUTTON_WRITE7,451,135,23,14
+    PUSHBUTTON      "读",IDC_BUTTON_READ_DATA8,427,150,23,14
+    PUSHBUTTON      "写",IDC_BUTTON_WRITE8,451,150,23,14
+    PUSHBUTTON      "读",IDC_BUTTON_READ_DATA9,427,166,23,14
+    PUSHBUTTON      "写",IDC_BUTTON_WRITE9,451,166,23,14
+    PUSHBUTTON      "读",IDC_BUTTON_READ_DATA10,427,182,23,14
+    PUSHBUTTON      "写",IDC_BUTTON_WRITE10,451,182,23,14
+    PUSHBUTTON      "读",IDC_BUTTON_READ_DATA11,427,199,23,14
+    PUSHBUTTON      "写",IDC_BUTTON_WRITE11,451,199,23,14
+    PUSHBUTTON      "循环读取浮点数",IDC_BTN_FLOAT,358,18,65,14
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080403a8"
+        BEGIN
+            VALUE "CompanyName", "TODO: <公司名>"
+            VALUE "FileDescription", "TODO: <文件说明>"
+            VALUE "FileVersion", "1.0.0.1"
+            VALUE "InternalName", "SandarModbusDemo.exe"
+            VALUE "LegalCopyright", "TODO: (C) <公司名>。保留所有权利。"
+            VALUE "OriginalFilename", "SandarModbusDemo.exe"
+            VALUE "ProductName", "TODO: <产品名>"
+            VALUE "ProductVersion", "1.0.0.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 936
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 163
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 55
+    END
+
+    IDD_SANDARMODBUSDEMO_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 474
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 366
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    IDS_ABOUTBOX            "关于 SandarModbusDemo(&A)..."
+END
+
+#endif    // 中文(简体，中国) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)
+LANGUAGE 4, 2
+#pragma code_page(936)
+#include "res\SandarModbusDemo.rc2"  // 非 Microsoft Visual C++ 编辑的资源
+#include "l.CHS\afxres.rc"      // 标准组件
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
